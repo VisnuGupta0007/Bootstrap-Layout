@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.0/css/all.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <title>Bootstrap</title>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar px-5  d-flex justify-content-between fw-bold align-items-center">
+        <div class=" w-25">
+            <img src="./images/logo-v3.png" alt="logo">
+        </div>
+        <div class=" d-flex text-muted">
+
+            <ul>HOME</ul>
+            <ul>PAGES</ul>
+            <ul>TOUR LIST</ul>
+            <ul>TOUR SEARCH</ul>
+            <ul>DSTINATION</ul>
+            <ul>DATE & PRICING</ul>
+            <ul>BLOG</ul>
+            <ul>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </ul>
+
+        </div>
+    </div>
+
+    <!-- HeroSection -->
+
+    <div id="hero-1">
+
+        <h1>
+            Find Next Place To Visit
+        </h1>
+
+        <h3>
+            Discover amzaing places at exclusive deals
+        </h3>
+
+        <div class=" d-flex justify-content-center gap-1" style="padding-bottom: 150px;">
+
+            <div class=" text-black bg-white px-3 py-2  d-flex align-items-center " style=" width: 270px;">
+                <input type="text" placeholder="Keywords"
+                    style="outline: none; border: 1px solid #ccc; padding: 8px; border-color: white;" />
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <div class="text-black bg-white  py-2 d-flex align-items-center" style="width: 200px;">
+                <select
+                    style="  appearance: none; border: none; background: transparent;width: 70%; position: relative; forced-color-adjust:inherit;   padding: 6px  6px 10px;">
+                    <option value="">Destination</option>
+                    <option value="1">Africe Advanture</option>
+                    <option value="2">Africe Wild</option>
+                    <option value="2">America</option>
+                    <option value="2">Asia </option>
+                    <option value="2">Scandinavia</option>
+                    <option value="2">Western Europe</option>
+                </select> <i class="fa-solid fa-caret-down"></i>
+
+
+            </div>
+
+            <div class="text-black bg-white  py-2 d-flex align-items-center"
+                style="width: 200px; padding: 6px  6px 8px;">
+                <select
+                    style="  appearance: none; border: none; background: transparent;width: 70%; position: relative; forced-color-adjust:inherit;   padding: 6px 30px 6px 8px; ">
+                    <option value="">Duraction</option>
+                    <option value="1">1 Day Tour</option>
+                    <option value="2">2-4 Day Tour</option>
+                    <option value="2">5-7 Day Tour</option>
+                    <option value="2">7+ Day Tour </option>
+
+                </select> <i class="fa-solid fa-caret-down"></i>
+
+
+            </div>
+
+
+            <button class="hero-opt d-flex">Search</button>
+
+
+
+
+
+
+
+
+        </div>
+
+
+    </div>
+
+
+    <div class="opt d-flex justify-content-center position-relative  gap-5  px-5 pt-5 pb-2 ">
+        <div class=" gap-2">
+            <div>
+                <div class=" d-flex">
+                    <img src="./images/globe.png" alt="global" id="global">
+                    <div class="glob-text text-white">
+                        <h5 class=" fs-4 ">
+                            700+ Destinations
+                        </h5>
+                        <p class=" ">
+                            Our expert team handpicked <br> all destinations in this site
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <div class=" gap">
+            <div>
+                <div class=" d-flex">
+                    <img src="./images/discount.png" alt="Price Guarantee" id="price" class="">
+                    <div class="price-text text-white">
+                        <h5 class="fs-4 ">
+                            Best Price Guarantee
+                        </h5>
+                        <p class=" ">
+                            Price match within 48 hours of <br> order confirmation
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <div class=" gap-2">
+            <div>
+                <div class=" d-flex">
+                    <img src="./images/friend.png" alt="support" id="support">
+                    <div class="support-text text-white">
+                        <h5 class=" fs-4">
+                            Top Notch support
+                        </h5>
+                        <p class="  ">
+                            We are here to help, before, <br> during, and even after your trip.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Popular Destination -->
+
+    <h1 class=" fw-bold text-center">
+        Popular Destinations
+    </h1>
+    <h6 class="destination text-center d-flex justify-content-center align-items-center gap-2">
+        View All Destination <i class="fa-solid fa-right-long"></i>
+    </h6>
+    <!-- ////////////////////////////////////////////////////////////////////// -->
+    <div class="container text-center mt-5 ">
+        <div class="row">
+            <div class="text-hover col-sm-8 ">
+                <div class="position-relative">
+                    <img src="./images/western-europe.jpg" alt="Western Europe" class="img-fluid w-100">
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.4);">
+                    </div>
+                    <div class="">
+                        <h2 class="west-txt position-absolute   translate-middle text-white">
+                            Western Europe
+
+                        </h2>
+                        <p class="Europe-txt position-absolute  start-50 translate-middle text-white">
+                            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,
+                            there live the blind texts. Separate.
+                        </p>
+                        <button class="btn-tour position-absolute  start-50 translate-middle  fw-bold">
+                            View all tours
+                        </button>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+            <div class="col-sm-4">
+                <div class="position-relative text-hover">
+                    <img src="./images/scandinavla.jpg" alt="scandinavia" class="img-fluid w-100">
+
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.4);">
+                    </div>
+
+
+                    <h2 class="scandi-txt text-white">Scandinavia</h2>
+
+                    <!-- Optional paragraph -->
+                    <p class="scandi-para text-white">Discover the Nordic landscapes and cultural gems.</p>
+
+
+                    <button class="btn-scandi fw-bold mt-5">Explore Tours</button>
+                </div>
+            </div>
+
+        </div>
+        <div class="row mt-5">
+            <div class="col-sm">
+                <div class="position-relative text-hover">
+                    <img src="./images/asia.jpg" alt="Asia" class="img-fluid w-100">
+
+                    <!-- Dark overlay -->
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.4);">
+                    </div>
+
+                    <!-- Heading -->
+                    <h2 class="asia-txt text-white">Asia</h2>
+
+                    <!-- Optional paragraph -->
+                    <p class="asia-para text-white">Explore ancient temples, vibrant cultures, and breathtaking
+                        landscapes.</p>
+
+
+                    <button class="btn-asia">Discover Tours</button>
+                </div>
+            </div>
+
+
+
+            <div class="col-sm">
+                <div class="position-relative text-hover">
+                    <img src="./images/america.jpg" alt="America" class="img-fluid w-100">
+
+                    <!-- Overlay -->
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.4);">
+                    </div>
+
+                    <!-- Title -->
+                    <h2 class="america-txt text-white">America</h2>
+
+                    <!-- Optional paragraph -->
+                    <p class="america-para text-white">From the Grand Canyon to NYC, explore iconic destinations.</p>
+
+
+                    <button class="btn-america">Start Exploring</button>
+                </div>
+            </div>
+
+
+
+            <div class="col-sm">
+                <div class="position-relative text-hover">
+                    <img src="./images/africe-wild.jpg" alt="Africa Wild" class="img-fluid w-100">
+
+                    <!-- Overlay -->
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.4);">
+                    </div>
+
+
+                    <h2 class="region-title text-white">Africa Wild</h2>
+
+                    <!-- Optional paragraph -->
+                    <p class="region-para text-white">Embark on a wild safari adventure through untouched landscapes.
+                    </p>
+
+
+                    <button class="region-btn">See Tours</button>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+    <!-- ////////////////////////////////////////// -->
+    <!-- Popular Tour -->
+
+    <h1 class=" fw-bold text-center mt-4">
+        Popular Tour
+    </h1>
+    <h6 class="destination text-center d-flex justify-content-center align-items-center gap-2" id="Tour">
+        View All Popular Tour <i class="fa-solid fa-right-long"></i>
+    </h6>
+
+    <!--  Popular Tour Cards  -->
+
+    <div class=" d-flex mt-4 justify-content-between px-5 mb-5">
+
+
+        <!-- Card-1 -->
+
+        <div class="rome">
+            <div class="r-cont">
+                <img src="./images/Rome.jpg" alt="Rome" id="Rome-image">
+            </div>
+
+            <h6 class="best text-white px-3 pt-1  text-center text-capitalize position-relative ">
+                best seller
+            </h6>
+
+            <div class=" d-flex  gap-3 px-2">
+                <i class="bolt fa-solid fa-bolt fs-4 "></i>
+                <h6 class="About fs-4 fw-bold">Venice, Rome and Milan - 9 <br> Days 8 Nights
+                </h6>
+            </div>
+            <div class=" d-flex gap-3 text-secondary fw-bold px-2">
+                <img src="./images/timer.png" alt="timer" id="timer">
+                <h6> 7 Days</h6>
+            </div>
+
+            <div class=" d-flex justify-content-between px-2">
+                <div class="rating d-flex gap-1 ">
+                    <i class=" fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <h1 class=" text-secondary">
+                        (1 Review)
+                    </h1>
+                </div>
+                <div>
+                    <h6 class="strikethrough text-secondary fw-bold">$4,300</h6>
+                    <h6 class="value fs-4 fw-bold">$3,500</h6>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Card-2 -->
+
+        <div class="paris">
+            <div class="p-cont">
+                <img src="./images/Paris.jpg" alt="Rome" id="Paris-image">
+            </div>
+
+            <h6 class="best text-white px-3 pt-1 text-center text-capitalize position-relative ">
+                best seller
+            </h6>
+
+            <div class=" d-flex  gap-3 px-2">
+                <i class="bolt fa-solid fa-bolt fs-4 "></i>
+                <h6 class="About fs-4 fw-bold">Enquiry Form Only - Paris - 6 <br>
+                    Days
+                </h6>
+            </div>
+            <div class=" d-flex gap-3 text-secondary fw-bold px-2">
+                <img src="./images/timer.png" alt="timer" id="timer">
+                <h6> 5 Days</h6>
+            </div>
+
+            <div class=" d-flex justify-content-between px-2">
+                <div class="rating d-flex gap-1 ">
+                    <i class=" fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <h1 class=" text-secondary">
+                        (2 Review)
+                    </h1>
+                </div>
+                <div>
+                    <h6 class="strikethrough text-secondary fw-bold">$3,700</h6>
+                    <h6 class="value fs-4 fw-bold">$2,000</h6>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Card-3 -->
+
+        <div class="moscow">
+            <div class="m-cont">
+                <img src="./images/Moscow.jpg" alt="Rome" id="Moscow-image">
+            </div>
+
+
+
+            <div class=" d-flex  gap-3 px-2 mt-4 ">
+                <i class="bolt fa-solid fa-bolt fs-4 "></i>
+                <h6 class="About fs-4 fw-bold">Two Capitals Tour of 7 days and
+                    6 nights From Moscow
+                </h6>
+            </div>
+            <div class=" d-flex gap-3 text-secondary fw-bold px-2">
+                <img src="./images/timer.png" alt="timer" id="timer">
+                <h6> 7 Days</h6>
+            </div>
+
+            <div class=" d-flex justify-content-between px-2">
+                <div class="rating d-flex gap-1 ">
+                    <i class=" fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <h1 class=" text-secondary">
+                        (1 Review)
+                    </h1>
+                </div>
+                <div>
+                    <h6 class="strikethrough text-secondary fw-bold">$3,800</h6>
+                    <h6 class="value fs-4 fw-bold">$3,500</h6>
+                </div>
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <!-- Discount Card -->
+
+    <div class="discount-card mt-5 d-flex justify-content-center">
+        <div class="discount-left">
+            <h5 class="s-deal fw-semibold  ">Enjoy Summer Deals</h5>
+            <h2 class=" text-white fw-bold  ">Up to 40% Discount!</h2>
+            <button class="learn-more mt-5 d-flex  position-relative">LEARN MORE</button>
+            <img src="./images/transparent-logo.png" alt="Company-Logo" class=" mt-3">
+            <h6 class=" mt-2 text-white">*Terms applied</h6>
+        </div>
+        <div>
+            <img src="./images/camel.jpg" alt="camel" id="camel-img">
+        </div>
+    </div>
+
+    <!-- Recommended -->
+
+    <h1 class=" fw-bold text-center mt-4">
+        Our Recommended
+    </h1>
+    <h6 class="destination text-center d-flex justify-content-center align-items-center gap-2" id="Recommended">
+        View All Recommended <i class="fa-solid fa-right-long"></i>
+    </h6>
+
+    <!-- Recommended Card -->
+    <div class=" d-flex mt-4 justify-content-between px-5 mb-5 mt-4">
+
+
+        <!-- Card-1 -->
+
+        <div class="Oahu">
+            <div class="O-cont">
+                <img src="./images/Oahu.jpg" alt="Oahu" id="Oahu-image">
+            </div>
+
+
+
+            <div class=" d-flex  gap-3 mt-4 px-2">
+                <i class="bolt fa-solid fa-bolt fs-4 "></i>
+                <h6 class="About fs-5 fw-bold">5-Day Oahu Tour: Honolulu Pearl Harbor, & Diamond Head
+                </h6>
+            </div>
+            <div class=" d-flex gap-3 text-secondary fw-bold px-2">
+                <img src="./images/timer.png" alt="timer" id="timer">
+                <h6> 7 Days</h6>
+            </div>
+
+            <div class=" d-flex justify-content-between px-2">
+                <div class="rating d-flex gap-1 ">
+                    <i class=" fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <h1 class=" text-secondary">
+                        (1 Review)
+                    </h1>
+                </div>
+                <div>
+                    <h6 class="strikethrough text-secondary fw-bold">$4,300</h6>
+                    <h6 class="value fs-4 fw-bold">$3,500</h6>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Card-2 -->
+
+        <div class="snorkeling">
+            <div class="s-cont">
+                <img src="./images/snorkeling.jpg" alt="snorkeling" id="snorkeling-image">
+            </div>
+
+
+
+            <div class=" d-flex  gap-3 px-2 mt-4">
+                <i class="bolt fa-solid fa-bolt fs-4 "></i>
+                <h6 class="About fs-4 fw-bold">Enquiry Form Only - Paris - 6 <br>
+                    Days
+                </h6>
+            </div>
+            <div class=" d-flex gap-3 text-secondary fw-bold px-2">
+                <img src="./images/timer.png" alt="timer" id="timer">
+                <h6> 5 Days</h6>
+            </div>
+
+            <div class=" d-flex justify-content-between px-2">
+                <div class="rating d-flex gap-1 ">
+                    <i class=" fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <h1 class=" text-secondary">
+                        (2 Review)
+                    </h1>
+                </div>
+                <div>
+                    <h6 class="strikethrough text-secondary fw-bold">$3,700</h6>
+                    <h6 class="value fs-4 fw-bold">$2,000</h6>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Card-3 -->
+
+        <div class="turkey">
+            <div class="t-cont">
+                <img src="./images/turkey-tour.jpg" alt="turkey" id="turkey-image">
+            </div>
+            <h6 class="best text-white px-3 pt-1 text-center text-capitalize position-relative ">
+                best seller
+            </h6>
+
+
+            <div class=" d-flex  gap-3 px-2  ">
+                <i class="bolt fa-solid fa-bolt fs-4 "></i>
+                <h6 class="About fs-4 fw-bold">Two Capitals Tour of 7 days and
+                    6 nights From Moscow
+                </h6>
+            </div>
+            <div class=" d-flex gap-3 text-secondary fw-bold px-2">
+                <img src="./images/timer.png" alt="timer" id="timer">
+                <h6> 7 Days</h6>
+            </div>
+
+            <div class=" d-flex justify-content-between px-2">
+                <div class="rating d-flex gap-1 ">
+                    <i class=" fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    <h1 class=" text-secondary">
+                        (1 Review)
+                    </h1>
+                </div>
+                <div>
+                    <h6 class="strikethrough text-secondary fw-bold">$3,800</h6>
+                    <h6 class="value fs-4 fw-bold">$3,500</h6>
+                </div>
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <!-- Traveling Highlights -->
+
+    <div id="Traveling-Highlight" class=" text-center">
+        <h1 class="Traveling-heading fw-bold text-white ">Traveling Highlights</h1>
+        <h3 class="Traveling-adv text-white fw-semibold">Your New Traveling Idea</h3>
+
+    </div>
+
+    <!-- Customer-Card -->
+
+
+    <h6 class="customer mt-5 mb-5 fw-bold text-center d-flex justify-content-center align-items-center gap-2"
+        id="customer">
+        Customer Reviews
+    </h6>
+
+
+    <!-- Browser Tour Category -->
+
+    <div class="Browser d-flex justify-content-between mt-5">
+        <div>
+            <h1 class="category-tour-heading fs-3 fw-bold">Browse Tour By Category</h1>
+            <div class=" d-flex justify-content-between gap-5" id="category-option">
+                <div class="category-options">
+                    <h6>Outdoor Activities</h6>
+                    <h6>Cultural & Thematic Tours</h6>
+                    <h6>Family Friendly Tours</h6>
+                    <h6>Holiday & Seasonal Tours</h6>
+                </div>
+                <div class="category-options">
+                    <h6>City Tours</h6>
+                    <h6>Indulgence & Luxury Tours</h6>
+                    <h6>Relaxation Tours</h6>
+                    <h6>Wild & Adventure Tours</h6>
+                </div>
+            </div>
+
+        </div>
+
+        <div>
+            <h1 class=" fs-3 fw-bold">
+                Newsletter
+            </h1>
+            <div>
+                <p class=" mt-4">Subscribe for updates & promotions</p>
+                <div class="subscribe-inp d-flex">
+                    <div id="subscribe-input">
+                        <input type="text" id="sub-inp" placeholder="Your Email Address">
+                    </div>
+
+                    <button class="Subscribe d-flex text-white fw-bold px-3">SUBSCRIBE</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Recent Articles -->
+
+    <h1 class=" fw-bold text-center mt-4">
+        Recent Articles
+    </h1>
+    <h6 class="destination text-center d-flex justify-content-center align-items-center gap-2" id="Article">
+        View All Popular Tour <i class="fa-solid fa-right-long"></i>
+    </h6>
+
+
+
+
+    <div class=" d-flex gap-5 justify-content-center mt-5">
+
+
+        <!-- Card-1 -->
+        <div class="over-img">
+            <div class="image-banner position-relative ">
+
+                <img src="./images/article-1.jpg" alt="article-img" id="article-img">
+
+
+                <h2 class="artical-head overlay-text text-white position-relative  fw-bold fs-5 px-3">
+                    How to travel with paper map
+                </h2>
+                <p class="artical-p overlay-text text-white position-relative  px-3  pt-4">June 6 2016 <i
+                        class="fa-solid fa-circle text-white"></i> John Smith</p>
+            </div>
+        </div>
+
+        <!-- Card-2 -->
+
+        <div class="over-img">
+
+            <div class="image-banner position-relative ">
+                <img src="./images/article-2.jpg" alt="article-img" id="article-img">
+                <h2 class="artical-head overlay-text text-white position-relative  fw-bold fs-5 px-3">
+                    Change your place and get the fresh air
+                </h2>
+                <p class="artical-p overlay-text text-white position-relative  px-3">June 6 2016 <i
+                        class="fa-solid fa-circle text-white"></i> John Smith</p>
+            </div>
+
+        </div>
+
+
+        <!-- Crad-3 -->
+
+        <div class="over-img">
+
+
+            <div class="image-banner position-relative ">
+                <img src="./images/article-3.jpg" alt="article-img" id="article-img">
+                <h2 class="artical-head overlay-text text-white position-relative  fw-bold fs-5 px-3">
+                    Pityful a rethoric question ran
+                </h2>
+                <p class="artical-p overlay-text text-white position-relative  px-3 pt-4">June 6 2016 <i
+                        class="fa-solid fa-circle text-white"></i> John Smith</p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- featured -->
+
+    <div class=" mt-5">
+        <h1 class=" fw-bold text-center">We are featured in</h1>
+        <p class=" text-secondary text-center">
+            See what others are saying about us
+        </p>
+    </div>
+
+
+    <div class=" d-flex justify-content-center">
+
+        <div class="feature-icon">
+            <img src="./images/feature-icon-1.png" alt="">
+        </div>
+        <div class="feature-icon">
+            <img src="./images/feature-icon-2.png" alt="">
+        </div>
+        <div class="feature-icon">
+            <img src="./images/feature-icon-3.png" alt="">
+        </div>
+        <div class="feature-icon">
+            <img src="./images/feature-icon-4.png" alt="">
+        </div>
+        <div class="feature-icon">
+            <img src="./images/feature-icon-5.png" alt="">
+        </div>
+
+
+    </div>
+
+    <!-- Footer -->
+    <div class="foot-cont d-flex justify-content-between  bg-black text-white mt-5">
+
+        <div class=" ">
+            <h2 class="cnt fw-bold">Call Us</h2>
+            <h5 class="phone-gmail"><i class="fa-solid fa-phone"></i> +6-345-3456-233</h5>
+            <h2 class="cnt fw-bold">Email</h2>
+            <h5 class="phone-gmail">Ask@traveltourtheme.com</h5>
+        </div>
+
+        <div class="about">
+            <h1 class=" fw-bold">About Us</h1>
+            <h6 class=" mt-4">Our Story</h6>
+            <h6>Travel Blog & Tips</h6>
+            <h6>Working With Us</h6>
+            <h6>Be Our Partner</h6>
+        </div>
+
+
+        <div class="support">
+            <h1 class=" fw-bold ">Support</h1>
+            <h6 class=" mt-4">Customer Support</h6>
+            <h6>Privacy & Policy</h6>
+            <h6>Contact Channels</h6>
+
+        </div>
+
+        <div class="pay">
+            <h1 class=" fw-bold">Pay Safety With Us</h1>
+            <p class=" mt-4">
+                The Payment is encrypted and <br> tranmitted securly with an SSL <br> protocol.
+            </p>
+            <img src="./images/pay-icon.png" alt="Payment">
+        </div>
+
+
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,815 @@
+.navbar {
+    padding: 25px 10px 10px 10px;
+}
+
+
+#hero-1 {
+    background-image: url('./images/bgtravel.jpg');
+    background-position: center;
+    background-size: cover;
+    padding-top: 250px;
+    text-align: center;
+    color: white;
+}
+
+.hero-opt {
+    background-color: rgb(201, 85, 43);
+    border: none;
+    font-weight: bold;
+    color: white;
+    padding: 1rem 2.5rem;
+
+}
+
+select:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.opt {
+    background-color: rgb(201, 85, 43);
+    width: 90%;
+    margin-left: 4rem;
+    bottom: 3rem;
+    border-radius: 5px;
+}
+
+.opt p {
+    font-size: 14px;
+}
+
+#global,
+#price,
+#support {
+    height: 60px;
+}
+
+.glob-text,
+.price-text,
+.support-text {
+    margin-left: 20px;
+}
+
+
+
+.destination {
+    color: rgb(201, 85, 43);
+
+}
+
+
+
+
+
+
+
+/* ///////////////////////////////// */
+.text-hover .west-txt {
+    position: absolute;
+    left: 50%;
+    top: 90%;
+    transform: translateX(-50%);
+    opacity: 1;
+    transition: top 0.6s ease, opacity 0.4s ease;
+}
+
+
+.text-hover .Europe-txt,
+.text-hover .btn-tour {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.6s ease;
+    color: white;
+}
+
+.text-hover .Europe-txt {
+    top: 70%;
+    width: 80%;
+    text-align: center;
+}
+
+
+.text-hover .btn-tour {
+    top: 85%;
+    border: none;
+    background: transparent;
+    color: rgb(201, 85, 43);
+    font-weight: bold;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+.text-hover:hover .west-txt {
+    top: 50%;
+    opacity: 1;
+}
+
+
+.text-hover:hover .Europe-txt,
+.text-hover:hover .btn-tour {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(-10px);
+
+}
+
+
+/* Europe */
+
+.text-hover {
+    position: relative;
+}
+
+/* Heading animation */
+
+/* Scandi */
+.scandi-txt {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 1;
+    transition: top 0.6s ease, opacity 0.4s ease;
+}
+
+
+.scandi-para,
+.btn-scandi {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.6s ease;
+    color: white;
+    text-align: center;
+}
+
+
+.scandi-para {
+    top: 55%;
+    width: 80%;
+    font-size: 14px;
+}
+
+
+.btn-scandi {
+    top: 60%;
+    border: none;
+    background: transparent;
+    color: rgb(201, 85, 43);
+    font-weight: bold;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+.text-hover:hover .scandi-txt {
+    top: 40%;
+    opacity: 1;
+}
+
+.text-hover:hover .scandi-para,
+.text-hover:hover .btn-scandi {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+
+/* Asia */
+.text-hover {
+    position: relative;
+}
+
+
+.asia-txt {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 1;
+    transition: top 0.6s ease, opacity 0.4s ease;
+}
+
+
+.asia-para,
+.btn-asia {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.6s ease;
+    color: white;
+    text-align: center;
+}
+
+
+.asia-para {
+    top: 60%;
+    width: 80%;
+    font-size: 14px;
+}
+
+
+.btn-asia {
+    top: 70%;
+    border: none;
+    background: transparent;
+    color: rgb(201, 85, 43);
+    font-weight: bold;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+.text-hover:hover .asia-txt {
+    top: 40%;
+    opacity: 1;
+}
+
+.text-hover:hover .asia-para,
+.text-hover:hover .btn-asia {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+
+
+/* America */
+.text-hover {
+    position: relative;
+}
+
+
+.america-txt {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 1;
+    transition: top 0.6s ease, opacity 0.4s ease;
+}
+
+
+.america-para,
+.btn-america {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.6s ease;
+    color: white;
+    text-align: center;
+}
+
+
+.america-para {
+    top: 60%;
+    width: 80%;
+    font-size: 14px;
+}
+
+
+.btn-america {
+    top: 70%;
+    border: none;
+    background: transparent;
+    color: rgb(201, 85, 43);
+    font-weight: bold;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+.text-hover:hover .america-txt {
+    top: 40%;
+    opacity: 1;
+}
+
+.text-hover:hover .america-para,
+.text-hover:hover .btn-america {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+
+/* Region */
+.text-hover {
+    position: relative;
+}
+
+
+.region-title {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 1;
+    transition: top 0.6s ease, opacity 0.4s ease;
+}
+
+
+.region-para,
+.region-btn {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.6s ease;
+    color: white;
+    text-align: center;
+}
+
+
+.region-para {
+    top: 60%;
+    width: 80%;
+    font-size: 14px;
+}
+
+
+.region-btn {
+    top: 70%;
+    border: none;
+    background: transparent;
+    color: rgb(201, 85, 43);
+    font-weight: bold;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+.text-hover:hover .region-title {
+    top: 40%;
+    opacity: 1;
+}
+
+.text-hover:hover .region-para,
+.text-hover:hover .region-btn {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+/* ////////////////////////////////////////////////// */
+
+.btn-1 {
+    color: rgb(201, 85, 43);
+    background-color: transparent;
+    border: none;
+    font-weight: 800;
+}
+
+#Tour {
+    position: relative;
+}
+
+#Tour::before {
+    content: "POPULAR";
+    position: absolute;
+    font-weight: 800;
+    top: 50%;
+    left: 45%;
+    font-size: 7rem;
+    color: rgba(0, 0, 0, 0.05);
+    transform: translate(-40%, -40%);
+    z-index: 0;
+
+
+}
+
+.rome,
+.paris,
+.moscow {
+    width: 25rem;
+    overflow: hidden;
+    box-shadow: 4px 4px 8px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+
+
+
+.r-cont {
+    height: 18rem;
+    overflow: hidden;
+}
+
+#Rome-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease;
+    transform-origin: center center;
+}
+
+#Rome-image:hover {
+    transform: scale(1.1);
+}
+
+
+.p-cont {
+    height: 18rem;
+    overflow: hidden;
+}
+
+#Paris-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease;
+    transform-origin: center center;
+}
+
+#Paris-image:hover {
+    transform: scale(1.1);
+}
+
+.m-cont {
+    height: 18rem;
+    overflow: hidden;
+
+}
+
+#Moscow-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease-in-out;
+    transform-origin: center center;
+
+}
+
+#Moscow-image:hover {
+    transform: scale(1.1);
+
+}
+
+.best {
+    left: 1rem;
+    bottom: 1rem;
+    display: flex;
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+    background-color: rgb(201, 85, 43);
+    width: fit-content;
+    height: 25px;
+}
+
+.bolt {
+    color: rgb(201, 85, 43);
+}
+
+#timer {
+    height: 20px;
+    width: 20px;
+    color: rgb(201, 85, 43);
+}
+
+.rating h1 {
+    font-size: 12px;
+
+}
+
+#star {
+    color: rgb(219, 188, 8);
+}
+
+.strikethrough {
+    text-decoration: line-through;
+}
+
+.value {
+    color: rgb(201, 85, 43);
+}
+
+
+
+.discount-left {
+    background-color: rgb(201, 85, 43);
+    padding: 5rem;
+    text-align: center;
+    height: 20rem;
+}
+
+
+.learn-more {
+    background-color: black;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    margin-left: 5.5rem;
+
+}
+
+.s-deal {
+    color: rgb(219, 215, 215);
+}
+
+#camel-img {
+    height: 20rem;
+    width: 100%;
+}
+
+
+#Recommended {
+    position: relative;
+}
+
+#Recommended::before {
+    content: "RECOMMENDED";
+    position: absolute;
+    font-weight: 800;
+    top: 50%;
+    left: 45%;
+    font-size: 7rem;
+    color: rgba(0, 0, 0, 0.05);
+    transform: translate(-40%, -40%);
+    z-index: 0;
+}
+
+.Oahu,
+.snorkeling,
+.turkey {
+    width: 25rem;
+    overflow: hidden;
+    box-shadow: 4px 4px 8px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+
+
+
+.O-cont {
+    height: 18rem;
+    overflow: hidden;
+}
+
+#Oahu-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease;
+    transform-origin: center center;
+}
+
+#Oahu-image:hover {
+    transform: scale(1.1);
+}
+
+
+.s-cont {
+    height: 18rem;
+    overflow: hidden;
+}
+
+#snorkeling-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease;
+    transform-origin: center center;
+}
+
+#snorkeling-image:hover {
+    transform: scale(1.1);
+}
+
+.t-cont {
+    height: 18rem;
+    overflow: hidden;
+
+}
+
+#turkey-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s ease-in-out;
+    transform-origin: center center;
+    height: 30rem;
+
+}
+
+#turkey-image:hover {
+    transform: scale(1.1);
+
+}
+
+#Traveling-Highlight {
+    background-image: url('./images/Traveling-Highlight.jpg');
+    width: 100%;
+    padding: 20rem 10rem 20rem 10rem;
+
+}
+
+.Traveling-heading {
+    font-size: 4rem;
+
+}
+
+
+
+.Traveling-adv {
+    font-size: 2rem;
+}
+
+
+.customer{
+    font-size: 3rem;
+}
+
+#customer {
+    position: relative;
+}
+
+#customer::before {
+    content: "TESTIMONIAL";
+    position: absolute;
+    font-weight: 800;
+    top: 50%;
+    left: 45%;
+    font-size: 7rem;
+    color: rgba(0, 0, 0, 0.05);
+    transform: translate(-40%, -40%);
+    z-index: 0;
+}
+
+
+#category-option {
+    color: rgb(201, 85, 43);
+    font-weight: lighter;
+    margin-top: 2rem;
+
+}
+
+.Browser {
+    background-color: rgb(238, 236, 234);
+    padding: 3rem 10rem;
+}
+
+.subscribe-inp {
+    border: none;
+    height: 3rem;
+
+}
+
+
+
+.subscribe-inp button {
+    background-color: rgb(201, 85, 43);
+    border: none;
+    text-align: center;
+    padding-top: 10px;
+
+}
+
+#subscribe-input {
+    width: 20rem;
+    align-items: center;
+    background-color: white;
+
+}
+
+#sub-inp {
+    border: 2px solid white;
+    padding-top: 10px;
+}
+
+#sub-inp:focus {
+    outline: none;
+}
+
+
+.category-options h6 {
+    padding: 0.4rem 0rem;
+}
+
+
+#Article {
+    position: relative;
+}
+
+
+
+#article-img {
+    height: 24rem;
+}
+
+
+
+.artical-head,
+.artical-p {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: bottom 1s ease, opacity 0.4s ease;
+}
+
+.artical-head {
+    bottom: 30%;
+    opacity: 1;
+}
+
+.artical-p {
+    bottom: 30%;
+    opacity: 1;
+}
+
+.image-banner:hover .artical-head,
+.image-banner:hover .artical-p {
+    bottom: 50%;
+
+}
+
+
+.image-banner {
+    position: relative;
+    overflow: hidden;
+    width: 20rem;
+    height: 23rem;
+}
+
+.image-banner:hover {
+    transform: scale(1.1);
+    transition: transform 1s ease-in-out;
+    transform-origin: center center;
+}
+
+
+.image-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    /* Dark shade with 30% opacity */
+    transition: opacity 0.4s ease;
+    z-index: 1;
+
+}
+
+
+.image-banner:hover::before {
+    opacity: 1;
+
+}
+
+
+.artical-head,
+.artical-p {
+    position: absolute;
+    left: 50%;
+    z-index: 2;
+}
+
+.over-img {
+    width: 20rem;
+    height: 23rem;
+    overflow: hidden;
+}
+
+.feature-icon {
+    width: 15rem;
+}
+
+.foot-cont {
+    padding: 2rem 10rem;
+}
+
+.cnt {
+    color: rgb(201, 85, 43);
+    font-size: 1.5rem;
+
+}
+
+.phone-gmail {
+    font-size: 1;
+}
+
+.about h1 {
+    font-size: 1.5rem;
+}
+
+.support h1 {
+    font-size: 1.5rem;
+}
+
+.pay h1 {
+    font-size: 1.5rem;
+}
+
+.about .support .pay h6 {
+    font-size: 12px;
+}
+
+
